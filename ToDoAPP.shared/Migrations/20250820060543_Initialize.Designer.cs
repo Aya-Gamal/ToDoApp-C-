@@ -12,8 +12,8 @@ using ToDoAPP.shared.Data;
 namespace ToDoAPP.shared.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250814173149_AddDescToCategorirs")]
-    partial class AddDescToCategorirs
+    [Migration("20250820060543_Initialize")]
+    partial class Initialize
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)

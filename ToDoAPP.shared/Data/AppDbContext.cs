@@ -19,7 +19,7 @@ namespace ToDoAPP.shared.Data
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server=localhost;Database=ToDoDB;Trusted_Connection=True;TrustServerCertificate=True");
+            optionsBuilder.UseSqlServer("Server=(localdb)\\MSSQLLocalDB;Database=ToDoDB;Trusted_Connection=True;TrustServerCertificate=True");
 
         }
 
@@ -53,7 +53,8 @@ namespace ToDoAPP.shared.Data
                 entity.HasData(
                     new {Id = 1, Name="Personal", Description = "Your Personal Tasks"},
                     new {Id = 2, Name="Work", Description= "Your Work Tasks" },
-                    new {Id = 3,  Name="other"}
+                    new {Id = 3,  Name="other", Description= "other"},
+                    new {Id = 4,  Name="outdoor", Description= "outdoor"}
                     );
             });
 

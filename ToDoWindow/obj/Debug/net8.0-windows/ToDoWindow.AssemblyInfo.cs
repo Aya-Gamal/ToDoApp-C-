@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ToDoWindow")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+610bc895f172471ed2c2f2e95d2e0a2329eabfdc")]
 [assembly: System.Reflection.AssemblyProductAttribute("ToDoWindow")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ToDoWindow")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

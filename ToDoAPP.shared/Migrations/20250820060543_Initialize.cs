@@ -8,7 +8,7 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace ToDoAPP.shared.Migrations
 {
     /// <inheritdoc />
-    public partial class InitialDb : Migration
+    public partial class Initialize : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
@@ -24,6 +24,7 @@ namespace ToDoAPP.shared.Migrations
                     Id = table.Column<int>(type: "int", nullable: false)
                         .Annotation("SqlServer:Identity", "1, 1"),
                     Name = table.Column<string>(type: "nvarchar(100)", nullable: false),
+                    Description = table.Column<string>(type: "nvarchar(500)", nullable: false, defaultValue: ""),
                     IsActive = table.Column<bool>(type: "bit", nullable: false, defaultValue: false)
                 },
                 constraints: table =>
@@ -60,13 +61,18 @@ namespace ToDoAPP.shared.Migrations
             migrationBuilder.InsertData(
                 schema: "dbo",
                 table: "Categories",
-                columns: new[] { "Id", "Name" },
+                columns: new[] { "Id", "Description", "Name" },
                 values: new object[,]
                 {
-                    { 1, "Prtsonal" },
-                    { 2, "Work" },
-                    { 3, "other" }
+                    { 1, "Your Personal Tasks", "Personal" },
+                    { 2, "Your Work Tasks", "Work" }
                 });
+
+            migrationBuilder.InsertData(
+                schema: "dbo",
+                table: "Categories",
+                columns: new[] { "Id", "Name" },
+                values: new object[] { 3, "other" });
 
             migrationBuilder.CreateIndex(
                 name: "IX_ToDoItems_CategoryId",

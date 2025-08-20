@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Admin\\Desktop\\qqq\\ToDoAPP.shared\\ToDoAPP.shared\\ToDoAPP.shared.csproj": {}
+    "D:\\Aya\\C#\\Sessions\\ToDoApp-C-\\ToDoAPP.shared\\ToDoAPP.shared.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Admin\\Desktop\\qqq\\ToDoAPP.shared\\ToDoAPP.shared\\ToDoAPP.shared.csproj": {
+    "D:\\Aya\\C#\\Sessions\\ToDoApp-C-\\ToDoAPP.shared\\ToDoAPP.shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Admin\\Desktop\\qqq\\ToDoAPP.shared\\ToDoAPP.shared\\ToDoAPP.shared.csproj",
+        "projectUniqueName": "D:\\Aya\\C#\\Sessions\\ToDoApp-C-\\ToDoAPP.shared\\ToDoAPP.shared.csproj",
         "projectName": "ToDoAPP.shared",
-        "projectPath": "C:\\Users\\Admin\\Desktop\\qqq\\ToDoAPP.shared\\ToDoAPP.shared\\ToDoAPP.shared.csproj",
-        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Admin\\Desktop\\qqq\\ToDoAPP.shared\\ToDoAPP.shared\\obj\\",
+        "projectPath": "D:\\Aya\\C#\\Sessions\\ToDoApp-C-\\ToDoAPP.shared\\ToDoAPP.shared.csproj",
+        "packagesPath": "C:\\Users\\hp\\.nuget\\packages\\",
+        "outputPath": "D:\\Aya\\C#\\Sessions\\ToDoApp-C-\\ToDoAPP.shared\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\hp\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -44,7 +44,7 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.100"
+        "SdkAnalysisLevel": "9.0.300"
       },
       "frameworks": {
         "net8.0": {
@@ -87,7 +87,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.101/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.302/PortableRuntimeIdentifierGraph.json"
         }
       }
     }

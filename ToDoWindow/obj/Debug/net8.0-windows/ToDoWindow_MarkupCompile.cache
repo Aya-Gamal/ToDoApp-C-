@@ -4,16 +4,16 @@
 winexe
 C#
 .cs
-C:\Users\Admin\Desktop\qqq\ToDoAPP.shared\ToDoWindow\obj\Debug\net8.0-windows\
+D:\Aya\C#\Sessions\ToDoApp-C-\ToDoWindow\obj\Debug\net8.0-windows\
 ToDoWindow
 none
 false
-TRACE;DEBUG;NET;NET8_0;NETCOREAPP
-C:\Users\Admin\Desktop\qqq\ToDoAPP.shared\ToDoWindow\App.xaml
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\Aya\C#\Sessions\ToDoApp-C-\ToDoWindow\App.xaml
 11407045341
 
 4-1422857764
-229-1524263690
+2291584373993
 MainWindow.xaml;
 
 False

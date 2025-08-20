@@ -12,8 +12,8 @@ using ToDoAPP.shared.Data;
 namespace ToDoAPP.shared.Migrations
 {
     [DbContext(typeof(AppDbContext))]
-    [Migration("20250814141833_InitialDb")]
-    partial class InitialDb
+    [Migration("20250820060752_AddNewData")]
+    partial class AddNewData
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -33,6 +33,12 @@ namespace ToDoAPP.shared.Migrations
 
                     SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
 
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("nvarchar(500)")
+                        .HasDefaultValue("");
+
                     b.Property<bool>("IsActive")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("bit")
@@ -50,17 +56,26 @@ namespace ToDoAPP.shared.Migrations
                         new
                         {
                             Id = 1,
-                            Name = "Prtsonal"
+                            Description = "Your Personal Tasks",
+                            Name = "Personal"
                         },
                         new
                         {
                             Id = 2,
+                            Description = "Your Work Tasks",
                             Name = "Work"
                         },
                         new
                         {
                             Id = 3,
+                            Description = "other",
                             Name = "other"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Description = "outdoor",
+                            Name = "outdoor"
                         });
                 });
 

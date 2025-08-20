@@ -65,7 +65,14 @@ namespace ToDoAPP.shared.Migrations
                         new
                         {
                             Id = 3,
+                            Description = "other",
                             Name = "other"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Description = "outdoor",
+                            Name = "outdoor"
                         });
                 });
 
