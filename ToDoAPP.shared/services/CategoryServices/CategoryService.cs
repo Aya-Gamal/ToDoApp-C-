@@ -17,6 +17,8 @@ namespace ToDoAPP.shared.services
         Category Add(CategoryDto dto);
         Category? Update(int id, CategoryDto dto);
 
+        Category? Delete(int id);
+
     }
     public partial class CategoryService : ICategoryService
     {
@@ -36,9 +38,13 @@ namespace ToDoAPP.shared.services
             return newCategory.Entity;
         }
 
+   
+
         public List<Category> GetCategories()
         {
-            return _context.Categories.ToList();
+            return _context.Categories
+                .Include(c=> c.Items)
+                .ToList();
         }
 
         public Category? GetCategory(int id)
@@ -53,5 +59,16 @@ namespace ToDoAPP.shared.services
             _context.SaveChanges();
             return current;
         }
+        public Category? Delete(int id)
+        {
+            var category = _context.Categories.FirstOrDefault(c=> c.Id == id);
+            if (category != null)
+            {
+                _context.Categories.Remove(category);
+                _context.SaveChanges();
+            }
+            return category;
+        }
+
     }
 }
